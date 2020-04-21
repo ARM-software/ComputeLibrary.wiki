@@ -1,5 +1,3 @@
-# Documentation
-
 Links to the documentation for each release:
 
 - [v20.02.1](https://arm-software.github.io/ComputeLibrary/v20.02.1/)
