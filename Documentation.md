@@ -1,4 +1,5 @@
 Links to the documentation for each release:
+- [v23.02](https://arm-software.github.io/ComputeLibrary/v23.02/)
 - [v22.11](https://arm-software.github.io/ComputeLibrary/v22.11/)
 - [v22.08](https://arm-software.github.io/ComputeLibrary/v22.08/)
 - [v22.05](https://arm-software.github.io/ComputeLibrary/v22.05/)
