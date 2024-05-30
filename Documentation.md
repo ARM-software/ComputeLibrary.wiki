@@ -1,4 +1,5 @@
 Links to the documentation for each release:
+- [v24.05](https://arm-software.github.io/ComputeLibrary/v24.05)
 - [v24.04](https://arm-software.github.io/ComputeLibrary/v24.04)
 - [v24.02.1](https://arm-software.github.io/ComputeLibrary/v24.02.1)
 - [v24.02](https://arm-software.github.io/ComputeLibrary/v24.02)
@@ -18,4 +19,3 @@ Links to the documentation for each release:
 - [v21.05](https://arm-software.github.io/ComputeLibrary/v21.05/)
 - [v21.02](https://arm-software.github.io/ComputeLibrary/v21.02/)
 - [v20.11](https://arm-software.github.io/ComputeLibrary/v20.11/)
-- [v20.08](https://arm-software.github.io/ComputeLibrary/v20.08/)
