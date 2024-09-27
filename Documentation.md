@@ -1,4 +1,5 @@
 Links to the documentation for each release:
+- [v24.09](https://artificial-intelligence.sites.arm.com/computelibrary/v24.09/index.xhtml)
 - [v24.08.1](https://artificial-intelligence.sites.arm.com/computelibrary/v24.08.1/index.xhtml)
 - [v24.08](https://artificial-intelligence.sites.arm.com/computelibrary/v24.08/index.xhtml)
 - [v24.07](https://arm-software.github.io/ComputeLibrary/v24.07)
