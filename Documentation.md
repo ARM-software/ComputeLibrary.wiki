@@ -1,4 +1,5 @@
 Links to the documentation for each release:
+- [v25.03](https://artificial-intelligence.sites.arm.com/computelibrary/v25.03/index.xhtml)
 - [v25.02.1](https://artificial-intelligence.sites.arm.com/computelibrary/v25.02.1/index.xhtml)
 - [v25.02](https://artificial-intelligence.sites.arm.com/computelibrary/v25.02/index.xhtml)
 - [v25.01](https://artificial-intelligence.sites.arm.com/computelibrary/v25.01/index.xhtml)
