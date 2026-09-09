@@ -1,4 +1,5 @@
 Links to the documentation for each release:
+- [v53.3.0](https://artificial-intelligence.sites.arm.com/computelibrary/v53.3.0/index.xhtml)
 - [v53.2.0](https://artificial-intelligence.sites.arm.com/computelibrary/v53.2.0/index.xhtml)
 - [v53.1.0](https://artificial-intelligence.sites.arm.com/computelibrary/v53.1.0/index.xhtml)
 - [v53.0.0](https://artificial-intelligence.sites.arm.com/computelibrary/v53.0.0/index.xhtml)
